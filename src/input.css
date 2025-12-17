@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@utility font-poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+@utility font-mont-regular {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+@theme {
+  --color-pink-kb: #FE9AA0;
+}
+
+@layer components {
+  body {
+    @apply bg-slate-100 font-poppins;
+  }
+  nav {
+    @apply bg-pink-kb w-full py-2 top-0 sticky shadow-md;
+  }
+  .card-category {
+    @apply bg-[#F7F7F8] p-7 rounded-lg text-gray-600 font-semibold text-xl h-40;
+  }
+}
